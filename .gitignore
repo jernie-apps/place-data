@@ -1,0 +1,4 @@
+node_modules/
+/lib/
+/data/
+.DS_Store
