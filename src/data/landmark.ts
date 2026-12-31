@@ -6,7 +6,7 @@
 export interface Landmark {
   /** In English, or in the local language if Geoapify only finds that. */
   name: string;
-  /** What Geoapify is asked for, if a shop comes first with the name alone. */
+  /** What Geoapify is asked for, if the name alone doesn't find it. */
   ask?: string;
   /** In Thai. The first one is shown. */
   thai: string[];
