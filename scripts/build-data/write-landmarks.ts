@@ -20,7 +20,7 @@ interface LandmarkRow {
 /** Well-known places that Wikidata has no Thai name for, or not the one people use. */
 const OWN = JSON.parse(readFileSync(
   join(import.meta.dirname, "../../src/data/landmarkNames.json"), "utf8"
-)) as {name: string; at: [number, number]; thai: string[]; isTown?: boolean}[];
+)) as {name: string; ask?: string; at: [number, number]; thai: string[]; isTown?: boolean}[];
 
 /** "Dragon Bridge (Da Nang)" and "Hyde Park, London" have a shorter name on a map. */
 const withoutNote = (name: string) => name.replace(/\s*\([^)]*\)$/, "").replace(/,.*$/, "");
