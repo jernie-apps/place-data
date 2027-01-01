@@ -31,3 +31,8 @@ stops, start the script again. It uses the downloads that are already in the fol
 
 The result is in `data/`. `data-manifest.json` has a SHA-256 for each file, and
 `src/data/format.ts` explains the format.
+
+## Licence
+
+The scripts in this repository are under the [MIT licence](LICENSE). The data that they make is
+not: each part keeps the licence of its source, as in the table above.

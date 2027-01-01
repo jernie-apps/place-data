@@ -1,6 +1,7 @@
 {
   "name": "place-data",
   "private": true,
+  "license": "MIT",
   "scripts": {
     "build": "tsc"
   },
